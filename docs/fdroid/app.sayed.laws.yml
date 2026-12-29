@@ -26,9 +26,9 @@ Binaries:
   https://github.com/lawsofbangladesh/apps/releases/download/v%v/laws-of-bangladesh-%v.apk
 
 Builds:
-  - versionName: 0.2.0
-    versionCode: 2000
-    commit: v0.2.0
+  - versionName: 0.2.2
+    versionCode: 2002
+    commit: v0.2.2
     sudo:
       - apt-get update
       - apt-get install -y build-essential npm rustup
@@ -55,5 +55,5 @@ AutoUpdateMode: Version
 UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+\.[0-9]+$
 UpdateCheckData: 
   src-tauri/tauri.android.conf.json|"versionCode":\s*(\d+)|src-tauri/tauri.conf.json|"version":\s*"([^"]+)"
-CurrentVersion: 0.2.0
-CurrentVersionCode: 2000
+CurrentVersion: 0.2.2
+CurrentVersionCode: 2002

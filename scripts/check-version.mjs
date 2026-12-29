@@ -19,6 +19,11 @@ const code = major * 1000000 + minor * 1000 + patch;
 const androidCode = json("src-tauri/tauri.android.conf.json").bundle.android.versionCode;
 if (androidCode !== code) wrong.push(["Android versionCode", `${androidCode} (expected ${code})`]);
 
+// A release builds the F-Droid recipe too, and that build fails late when the recipe names another version.
+const recipe = text("docs/fdroid/app.sayed.laws.yml");
+for (const line of [`versionName: ${version}`, `versionCode: ${code}`, `commit: v${version}`, `CurrentVersion: ${version}`, `CurrentVersionCode: ${code}`])
+  if (!recipe.includes(`${line}\n`)) wrong.push(["docs/fdroid/app.sayed.laws.yml", `needs "${line}"`]);
+
 if (wrong.length) {
   console.error(`tauri.conf.json has ${version}, but:`);
   for (const [file, value] of wrong) console.error(`  ${file}: ${value}`);

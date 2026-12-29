@@ -47,7 +47,7 @@ App ID: `app.sayed.laws`. The Microsoft Store package keeps its first ID, `abusa
 
 ## Releasing
 
-1. Set the same version in `package.json`, `package-lock.json`, `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml` and `src-tauri/Cargo.lock`, and the matching `versionCode` in `src-tauri/tauri.android.conf.json` (1.2.3 is 1002003). `node scripts/check-version.mjs` checks them.
+1. Set the same version in `package.json`, `package-lock.json`, `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml` and `src-tauri/Cargo.lock`, the matching `versionCode` in `src-tauri/tauri.android.conf.json` (1.2.3 is 1002003), and both in `docs/fdroid/app.sayed.laws.yml`. `node scripts/check-version.mjs` checks them.
 2. Optional: run the **Release** workflow by hand. It builds and tries every package without publishing.
 3. Push a tag such as `v0.2.0`. The workflow publishes one GitHub Release:
 

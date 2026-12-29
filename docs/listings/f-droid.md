@@ -22,7 +22,7 @@ Rules checked on 23 December 2026: [inclusion policy](https://f-droid.org/docs/I
 - [x] Phone screenshots in `images/phoneScreenshots` for `en-US` and `bn`
 - [x] Move the repository to `lawsofbangladesh/apps`
 - [ ] Release the tag, with the APK attached
-- [ ] In the merge request, replace `commit: v0.2.0` with the full commit hash, and use LF line endings
+- [ ] In the merge request, replace `commit: v0.2.2` with the full commit hash, and use LF line endings
 - [ ] After the Quran app is accepted: open the merge request, and mention the history below
 - [ ] Open the merge request in `fdroid/fdroiddata` from a public fork and an unprotected branch, one app per request
 
