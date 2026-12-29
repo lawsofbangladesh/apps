@@ -22,12 +22,6 @@ function extractDate(act: ActDetailType): string | null {
   return m ? m[1].trim() : null;
 }
 
-/** Build the original minlaw source URL from the act slug */
-function originalSourceUrl(act: ActDetailType): string {
-  const id = act.slug.replace("act-", "");
-  return `http://bdlaws.minlaw.gov.bd/act-details-${id}.html`;
-}
-
 /** Strip <Note>...</Note> blocks from text */
 const NOTE_REGEX = /<Note>[\s\S]*?<\/Note>/g;
 
@@ -90,7 +84,8 @@ export default function ActDetail({ act, volumeTitle: propsVolumeTitle, sectionI
     return () => clearTimeout(again);
   }, [act, sectionId]);
 
-  const aiPrompt = encodeURIComponent(`Read from https://laws.sayed.app/laws/act-${act.id} so I can ask questions about it. If this act refers to other acts, read them too for a better answer.`);
+  const onlineUrl = `https://laws.sayed.app/laws/act-${act.id}`;
+  const aiPrompt = encodeURIComponent(`Read from ${onlineUrl} so I can ask questions about it. If this act refers to other acts, read them too for a better answer.`);
   const chatGptUrl = `https://chatgpt.com/?q=${aiPrompt}`;
   const claudeUrl = `https://claude.ai/new?q=${aiPrompt}`;
   const perplexityUrl = `https://www.perplexity.ai/?q=${aiPrompt}`;
@@ -139,14 +134,14 @@ export default function ActDetail({ act, volumeTitle: propsVolumeTitle, sectionI
                 <a href={perplexityUrl} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center px-4 text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--brand-green-light)]">
                   {t("openInPerplexity")}
                 </a>
-                <a href={`https://laws.sayed.app/laws/act-${act.id}.md`} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center px-4 text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--brand-green-light)] border-t border-[var(--border)]">
+                <a href={`${onlineUrl}.md`} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center px-4 text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--brand-green-light)] border-t border-[var(--border)]">
                   {t("viewMarkdown")}
                 </a>
               </div>
             </div>
           </div>
-          <a href={originalSourceUrl(act)} target="_blank" rel="noopener noreferrer" className="btn max-sm:flex-1">
-            {t("viewOriginal")}
+          <a href={onlineUrl} target="_blank" rel="noopener noreferrer" className="btn max-sm:flex-1">
+            {t("readOnline")}
           </a>
         </div>
       </header>

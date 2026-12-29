@@ -72,7 +72,7 @@ The app is not notarized by Apple. Try to open it once, then go to **System Sett
 
 ## Source Data
 
-The app downloads a ready-made SQLite database from `https://bdlit.sayed.app/laws.sqlite.gz` (about 42 MB, 195 MB unpacked). It is built weekly from the official [Bangladesh Legal Database](http://bdlaws.minlaw.gov.bd/). Once a day the app checks whether the file has changed and offers the update; it never downloads one by itself.
+The app downloads a ready-made SQLite database from `https://bdlit.sayed.app/laws.sqlite.gz` (about 42 MB, 195 MB unpacked). It is built weekly from the public Bangladesh Legal Database (bdlaws.minlaw.gov.bd) of the [Legislative and Parliamentary Affairs Division](https://legislativediv.gov.bd/). Once a day the app checks whether the file has changed and offers the update; it never downloads one by itself.
 
 This app is independent and not affiliated with the Government of Bangladesh.
 

@@ -3,8 +3,10 @@ import { useLanguage } from "../i18n/LanguageContext";
 import Panel from "./Panel";
 
 const LINKS = [
+  { labelKey: "officialSource", text: "legislativediv.gov.bd", href: "https://legislativediv.gov.bd/" },
   { labelKey: "lawsWebsite", text: "laws.sayed.app", href: "https://laws.sayed.app" },
   { labelKey: "sourceCode", text: "github.com/lawsofbangladesh/apps", href: "https://github.com/lawsofbangladesh/apps" },
+  { labelKey: "lawTexts", text: "github.com/lawsofbangladesh/laws", href: "https://github.com/lawsofbangladesh/laws" },
   { labelKey: "privacyPolicy", text: "laws.sayed.app/privacy", href: "https://laws.sayed.app/privacy" },
 ];
 

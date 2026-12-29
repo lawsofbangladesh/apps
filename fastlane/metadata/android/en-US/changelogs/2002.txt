@@ -1,0 +1,2 @@
+- "Read online" opens each law on laws.sayed.app
+- The About page shows the official source and the open data

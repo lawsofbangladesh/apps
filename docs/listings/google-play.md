@@ -13,7 +13,7 @@ App ID `app.sayed.laws` (can never change after publishing). Texts and images ar
 ## App content answers
 - **Ads:** none
 - **App access:** everything is available without a login
-- **Government apps:** not made by or for a government. Name http://bdlaws.minlaw.gov.bd/ as the source of the information.
+- **Government apps:** not made by or for a government. Name https://legislativediv.gov.bd/ as the source of the information. Google rejects the listing when a source link does not open from abroad, and bdlaws.minlaw.gov.bd did not in December 2026.
 - **Data safety:** no data collected and none shared. The app only downloads the database file over HTTPS.
 - **Target audience:** 13 and over. Not directed at children.
 - **Content rating:** reference app; the law texts mention crimes, without pictures

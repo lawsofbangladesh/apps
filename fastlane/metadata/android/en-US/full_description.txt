@@ -20,6 +20,13 @@ Private and free
 • The app tells you when a newer law database is available. You choose when to download it.
 
 Not a government app
-This is an independent app. It does not represent the Government of Bangladesh or any government body. The texts come from the public Bangladesh Legal Database of the Ministry of Law, Justice and Parliamentary Affairs: http://bdlaws.minlaw.gov.bd/
+This is an independent, open-source app. It does not represent the Government of Bangladesh or any government body.
+
+Official source of the laws: Legislative and Parliamentary Affairs Division, Ministry of Law, Justice and Parliamentary Affairs, Government of Bangladesh: https://legislativediv.gov.bd/
+The texts were taken from its public database, Laws of Bangladesh.
+
+Unofficial copy to read online: https://laws.sayed.app
+Source code of the app: https://github.com/lawsofbangladesh/apps
+Law texts as open data: https://github.com/lawsofbangladesh/laws
 
 Check the official text before relying on it. Nothing in the app is legal advice.

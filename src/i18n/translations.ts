@@ -45,7 +45,7 @@ export const translations: Translations = {
   openInClaude: { en: "Claude", bn: "Claude" },
   openInPerplexity: { en: "Perplexity", bn: "Perplexity" },
   viewMarkdown: { en: "Markdown text", bn: "মার্কডাউন লেখা" },
-  viewOriginal: { en: "Official page", bn: "সরকারি পাতা" },
+  readOnline: { en: "Read online", bn: "অনলাইনে পড়ুন" },
   status: { en: "Status", bn: "অবস্থা" },
   dateOfPublication: { en: "Date of Publication", bn: "প্রকাশনার তারিখ" },
   actNo: { en: "Act No", bn: "আইন নং" },
@@ -74,7 +74,9 @@ export const translations: Translations = {
   appSubtitle: { en: "Search and read the laws of Bangladesh without internet.", bn: "ইন্টারনেট ছাড়াই বাংলাদেশের আইন খুঁজুন ও পড়ুন।" },
 
   lawsWebsite: { en: "Website of the laws", bn: "আইনের ওয়েবসাইট" },
-  sourceCode: { en: "Source code", bn: "সোর্স কোড" },
+  officialSource: { en: "Official source", bn: "সরকারি উৎস" },
+  sourceCode: { en: "Source code of the app", bn: "অ্যাপের সোর্স কোড" },
+  lawTexts: { en: "Law texts (open data)", bn: "আইনের লেখা (উন্মুক্ত)" },
   developerBio: { en: "Makes small, ad-free apps, mostly for Bangla.", bn: "ছোট ও বিজ্ঞাপনমুক্ত অ্যাপ বানান, বেশির ভাগই বাংলা ভাষার জন্য।" },
   disclaimer: { en: "An independent app, not affiliated with the Government of Bangladesh. Check the official text before relying on it.", bn: "এটি একটি স্বাধীন অ্যাপ, বাংলাদেশ সরকারের সঙ্গে সম্পর্কিত নয়। নির্ভর করার আগে সরকারি পাঠ্য মিলিয়ে নিন।" },
 

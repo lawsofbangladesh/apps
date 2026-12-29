@@ -4,7 +4,7 @@ The source code is licensed under the [MIT License](LICENSE). The content below 
 
 ## Law texts
 
-The texts come from the public [Bangladesh Legal Database](http://bdlaws.minlaw.gov.bd/). The app downloads them as a database; they are not stored in this repository. This app is independent and not affiliated with the Government of Bangladesh.
+The texts come from the public Bangladesh Legal Database (bdlaws.minlaw.gov.bd) of the [Legislative and Parliamentary Affairs Division](https://legislativediv.gov.bd/). The app downloads them as a database; they are not stored in this repository. This app is independent and not affiliated with the Government of Bangladesh.
 
 ## Fonts in `src/assets/fonts`
 
